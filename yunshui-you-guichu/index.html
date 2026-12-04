@@ -13,8 +13,9 @@
   <header class="site-header"><div class="header-inner">
     <p class="eyebrow">jcgame · Cultivation Sect Simulator</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective and last updated: August 12, 2026</p>
+    <p class="updated">Last updated December 4, 2026</p>
     <nav class="legal-nav" aria-label="Legal documents">
+      <a href="/games/cultivation-sect-simulator/">Game home</a>
       <a href="./" aria-current="page">Privacy Policy</a>
       <a href="./terms-of-service.html">Terms of Service</a>
       <a href="./data-deletion.html">Data Deletion</a>
@@ -22,24 +23,30 @@
   </div></header>
 
   <main>
-    <p>This Privacy Policy applies to <strong>Cultivation Sect Simulator</strong> (Chinese title: <strong>云水有归处</strong>; package name <strong>com.jcgame.shanmenzhiwai.global</strong>), referred to as the “Game,” and is provided by <strong>jcgame</strong> (“we,” “us,” or “our”).</p>
+    <p>This Privacy Policy applies to <strong>Cultivation Sect Simulator</strong> (Chinese title: <strong>修仙宗门模拟器：云水有归处</strong>; package name <strong>com.jcgame.shanmenzhiwai.global</strong>), referred to as the “Game,” and is provided by <strong>jcgame</strong> (“we,” “us,” or “our”).</p>
 
-    <div class="notice">The Game does not require or offer a player account. Game progress and settings are stored in the Game’s local app storage and are not uploaded to jcgame servers. The Game does use Google services for optional rewarded advertising, consent choices, standard app and session measurement, and limited custom ad-related analytics as described below.</div>
+    <div class="notice">The Game stores progress and settings on your device. You can also use a Google Play Games profile for cloud saves and leaderboards on Android. Google and Unity services support rewarded advertising, privacy choices, analytics, and subscriptions.</div>
 
     <div class="summary" aria-label="Privacy summary">
-      <div><strong>No game account</strong><span>No registration, login, or cloud-save profile is required.</span></div>
-      <div><strong>Local game saves</strong><span>Your sect and progress remain in the Game’s local app storage.</span></div>
-      <div><strong>Google services</strong><span>AdMob, UMP, and Firebase Analytics may process limited data.</span></div>
+      <div><strong>Local game saves</strong><span>You can play and save progress on your device without signing in.</span></div>
+      <div><strong>Google Play Games</strong><span>Your Play Games profile connects your cloud saves and leaderboard scores.</span></div>
+      <div><strong>Third-party services</strong><span>LevelPlay, AdMob, Unity Ads, UMP, Firebase, and Google Play may process limited data.</span></div>
     </div>
 
     <h2>1. Information Stored on Your Device</h2>
     <p>The Game stores save-slot data locally, including game progress, any sect name you enter, a locally generated player identifier, resources, characters, unlocks, event history, virtual rewards, ad-reward counters, statistics, and timestamps. It also stores preferences such as language, music and sound settings, selected tracks, and consent-related choices.</p>
-    <p>These local game saves are used only on your device. We do not operate a player-account system, game backend, or cloud-save service for this release, and we do not receive your sect name, local player identifier, or save-file contents.</p>
+    <p>Local saves let you continue playing on the same device. If you use cloud backup, the Game sends a copy of the save to Google Play Games as described below.</p>
 
-    <h2>2. Information Processed by Google Services</h2>
+    <h2>2. Information Processed by Third-Party Services</h2>
+    <h3>Google Play Games sign-in, cloud saves, and leaderboards</h3>
+    <p>On compatible Android devices, Google Play Games can sign you in at launch. The Game uses your game-specific Play Games player ID to associate cloud saves and scores with your profile and your Play Games display name to identify you in the Game.</p>
+    <p>After you sign in, automatic cloud backup is enabled by default and can be turned off in the Game’s cloud save screen. You can also choose a slot to save or load manually. Google stores uploaded saves with your Play Games profile. A backup includes the save data described above, including names you entered, the local save identifier, progress, and timestamps, along with the associated Play Games player ID and slot information. The Game retrieves the backup for the matching Play Games profile so you can restore it on a compatible device.</p>
+    <p>While signed in, the Game submits eligible sect reputation, disciple power, and ascension scores to Google Play Games. Google associates these scores with your profile. Your display name, rank, and score can be visible to other players according to your <a href="https://support.google.com/googleplay/answer/3129346">Play Games profile privacy settings</a>.</p>
+    <p>Google processes Play Games data as described in <a href="https://developer.android.com/games/pgs/data-collection">Play Games Services data disclosures</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
+
     <h3>Rewarded advertising and consent</h3>
-    <p>The Android version of the Game uses <strong>Google Mobile Ads (AdMob)</strong> to provide rewarded advertisements and Google’s <strong>User Messaging Platform (UMP)</strong> to request and honor consent and privacy choices. After applicable consent requirements are addressed, the advertising SDK may initialize and prepare an ad even if you do not ultimately choose to watch one.</p>
-    <p>Depending on your region, choices, device, and the advertisement served, Google and participating advertising providers may process:</p>
+    <p>The Android version of the Game uses <strong>Unity LevelPlay</strong> to mediate rewarded advertisements from participating providers, including <strong>Google Mobile Ads (AdMob)</strong> and <strong>Unity Ads</strong>. It uses Google’s <strong>User Messaging Platform (UMP)</strong> to request and honor consent and privacy choices. After applicable consent requirements are addressed, these advertising SDKs may initialize and prepare an ad even if you do not ultimately choose to watch one.</p>
+    <p>Depending on your region, choices, device, and the advertisement served, Unity, Google, and participating advertising providers may process:</p>
     <ul>
       <li>IP address, which may be used to estimate general location;</li>
       <li>Advertising ID and other identifiers where available, for permitted purposes such as ad delivery, measurement, security, and fraud prevention;</li>
@@ -53,17 +60,23 @@
     <p>The Game uses <strong>Firebase Analytics</strong> for standard app and session measurement and to understand whether rewarded-ad features are available and working. Analytics collection starts disabled and is enabled only when the consent state supplied through Google UMP permits collection.</p>
     <p>When enabled, Firebase may assign an app-instance identifier and process standard app, session, device, and approximate-location information. The Game sends limited ad-related events, including the feature placement, daily request count, ad-ready state, result category, latency range, lifecycle stage, and a bounded error or response category. We do not intentionally send Firebase your sect name, local player identifier, save contents, email address, or other user-entered game text.</p>
 
+    <h3>Google Play subscriptions</h3>
+    <p>The Game offers optional monthly and annual ad-free subscriptions through <strong>Google Play Billing</strong>, integrated with <strong>Unity In-App Purchasing (Unity IAP)</strong>. Google Play handles checkout and payment credentials. The Game and the purchase components process the product identifier, localized price, order or purchase status, and entitlement status needed to offer, confirm, restore, and manage the subscription.</p>
+    <p>While an eligible subscription is active, the Game treats the account’s store entitlement as ad-free and allows rewarded-ad benefits to be claimed without watching an advertisement. The Game checks the entitlement with Google Play when it starts or returns to the foreground. jcgame does not operate a separate subscription database and does not receive your full payment-card details.</p>
+
     <h3>Information you send to us</h3>
     <p>If you email us for support, privacy questions, or a deletion request, we receive your email address and the information you choose to include. Please do not send passwords, government identification, payment information, or other unnecessary sensitive information.</p>
 
-    <p>For more information about Google’s processing, see <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>, and the <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads data disclosure</a>.</p>
+    <p>For more information about third-party processing, see <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>, the <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads data disclosure</a>, and <a href="https://unity.com/legal/privacy-policy">Unity’s Privacy Policy</a>.</p>
 
     <h2>3. How Information Is Used</h2>
     <ul>
       <li>To store and restore your progress and preferences locally;</li>
+      <li>To recognize your Play Games profile, back up and restore progress, and operate the leaderboards when you use Google Play Games;</li>
       <li>To request and deliver a rewarded ad you choose to view and grant the related virtual reward after confirmed completion;</li>
       <li>To record and honor applicable consent and advertising privacy choices;</li>
       <li>To measure the availability, reliability, and outcomes of rewarded-ad features;</li>
+      <li>To offer, process, verify, restore, and manage an optional Google Play subscription and its ad-free entitlement;</li>
       <li>To deliver and measure advertising, prevent fraud and abuse, maintain security, and diagnose technical failures; and</li>
       <li>To respond to messages, privacy questions, and legally valid requests.</li>
     </ul>
@@ -72,14 +85,18 @@
     <p>Where applicable law requires consent for personalized advertising, analytics, device storage or access, or related processing, the Game uses Google UMP to request your choice. In other circumstances, limited processing may be necessary to provide a feature you request, comply with law, or support legitimate interests such as security, fraud prevention, and service reliability, subject to applicable rights.</p>
     <p>When Google indicates that a privacy-options entry point is required, an <strong>Ad Privacy Options</strong> button appears under <strong>Chronicle → Settings</strong> so you can review available choices. You may also be able to reset or delete the advertising ID, or limit its use, through Android settings; wording and availability vary by device and region.</p>
     <p>Watching a rewarded ad is optional. You can continue playing without watching it, but you will not receive the virtual reward offered for completing that ad.</p>
+    <p>You can manage or cancel a subscription through Google Play. Canceling stops future renewal but does not normally remove access before the end of the current paid period. Clearing the Game’s local data or uninstalling the Game does not cancel a subscription.</p>
 
     <h2>5. Sharing, Sale, and Targeted Advertising</h2>
-    <p>We do not sell personal information for money. Google, Firebase, and participating advertising providers may collect or receive the data described above for advertising, analytics, measurement, security, fraud prevention, diagnostics, and legal compliance. Depending on local law, the use of identifiers for personalized advertising may be considered “sharing,” “targeted advertising,” or a similar activity. Where required, you can control that activity through the Game’s Google consent flow.</p>
-    <p>We do not share your local save data with Google or operate another business server that receives it. We may disclose information you send directly to us if required by law, necessary to protect rights and safety, or needed to respond to your request.</p>
+    <p>We do not sell personal information for money. Unity, LevelPlay, Unity Ads, Google, AdMob, Firebase, Google Play, and participating advertising providers may collect or receive the data described above for advertising, analytics, purchase processing, measurement, security, fraud prevention, diagnostics, and legal compliance. Depending on local law, the use of identifiers for personalized advertising may be considered “sharing,” “targeted advertising,” or a similar activity. Where required, you can control that activity through the Game’s Google consent flow.</p>
+    <p>Purchase and subscription records are handled by Google Play and related purchase components. Google Play may retain transaction records as required for billing, accounting, fraud prevention, dispute resolution, and legal compliance. jcgame does not receive your full payment-card details.</p>
+    <p>Google Play Games receives cloud saves and scores to provide backup, restore, and ranking features. We may disclose information you send directly to us if required by law, necessary to protect rights and safety, or needed to respond to your request.</p>
 
     <h2>6. Retention and Deletion</h2>
     <p>Local game data remains in the Game’s app storage until you delete a save slot, clear the Game’s storage, or uninstall the Game. Consent and SDK preferences may remain locally until changed, expired, or cleared.</p>
+    <p>Google retains Play Games data under its policies and account settings. Use your <a href="./data-deletion.html#play-games-data">Play Games data controls</a> to manage or remove the Game’s data stored with your profile. Local deletion applies to data stored on that device.</p>
     <p>Firebase Analytics data is retained according to the retention settings configured for the applicable Google Analytics property. Those settings may not apply to standard aggregated reports, and Google and advertising providers otherwise retain information under their own settings, policies, and legal obligations.</p>
+    <p>Google Play and related purchase services retain subscription and transaction information according to their settings, policies, and legal obligations. The Game does not maintain a separate jcgame account or subscription database.</p>
     <p>Support and privacy correspondence is kept only as long as reasonably necessary to resolve the request and meet legal, security, or recordkeeping requirements.</p>
     <p>See our <a href="./data-deletion.html">Data Deletion Instructions and Request Page</a> for deletion options.</p>
 
@@ -93,7 +110,7 @@
     <p>Google, advertising providers, and jcgame may process information in countries other than the one where you live. Each party applies safeguards required for the processing it controls under applicable law. Information you email to us may also be processed where we or our service providers operate.</p>
 
     <h2>10. Your Privacy Rights</h2>
-    <p>Depending on where you live, you may have rights to access, correct, delete, restrict, or object to certain processing; receive a copy of certain information; withdraw consent; or appeal a response. Because the Game has no account and we do not receive local save data, we may not hold information that we can associate with your name or email. Requests concerning information independently controlled by Google or an advertising provider may need to be directed to that provider.</p>
+    <p>Depending on where you live, you may have rights to access, correct, delete, restrict, or object to certain processing; receive a copy of certain information; withdraw consent; or appeal a response. For data controlled by Google Play Games, use your Play Games profile settings. Contact us about information you send to jcgame. Requests about data independently controlled by an advertising provider may need to be directed to that provider.</p>
 
     <h2>11. Changes to This Policy</h2>
     <p>We may update this Privacy Policy when the Game, its services, or legal requirements change. We will revise the date above and publish the updated Policy at this URL. Material changes may also be communicated in the Game or store listing where appropriate.</p>
