@@ -1,0 +1,100 @@
+:root {
+  color-scheme: light;
+  --ink: #182a21;
+  --muted: #526258;
+  --green: #24563d;
+  --outline: #becec0;
+  --canvas: #edf3ed;
+  --paper: #fff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 1rem/1.7 system-ui, "Microsoft YaHei", "PingFang SC", sans-serif;
+}
+
+header {
+  padding: 3rem 0 3.75rem;
+  background: #193c2d;
+  color: #fff;
+}
+
+.header-inner, main, footer {
+  width: min(48rem, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.game-name {
+  margin: 0 0 .35rem;
+  color: #d7ebde;
+  font-weight: 650;
+}
+
+.game-name span { margin-inline-start: .35em; }
+
+h1, h2, h3 { line-height: 1.25; }
+h1 { margin: 0 0 .8rem; font-size: clamp(2rem, 6vw, 3.05rem); }
+h2, h3 { margin-block: 1.8rem .55rem; color: #203e2d; }
+h2 { font-size: 1.32rem; }
+h3 { font-size: 1.16rem; }
+
+.metadata {
+  margin: .2rem 0;
+  color: #d7ebde;
+  font-size: .9rem;
+  overflow-wrap: anywhere;
+}
+
+a { color: var(--green); text-underline-offset: .16em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid #945200; outline-offset: .2rem; }
+
+nav { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; margin-top: 1rem; }
+nav a { color: #fff; font-weight: 650; }
+nav a:focus-visible { outline-color: #fbd987; }
+
+main {
+  position: relative;
+  margin-block: -1.5rem 0;
+  padding: clamp(1.15rem, 5vw, 2.6rem);
+  border: 1px solid var(--outline);
+  border-radius: .85rem;
+  background: var(--paper);
+}
+
+main section:first-child > :first-child { margin-top: 0; }
+li + li { margin-top: .45rem; }
+ul, ol { padding-inline-start: 1.35rem; }
+
+.translation { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--outline); }
+.language-title { margin-top: 0; font-size: 1.55rem; }
+
+.notice {
+  padding: .7rem 1rem;
+  border-inline-start: .25rem solid var(--green);
+  background: #eef5ef;
+}
+
+footer { padding-block: 1.3rem 2rem; color: var(--muted); }
+
+.skip-link {
+  position: absolute;
+  z-index: 1;
+  top: .5rem;
+  left: .5rem;
+  padding: .55rem .8rem;
+  background: #fff;
+  transform: translateY(-160%);
+}
+.skip-link:focus { transform: none; }
+
+@media print {
+  body, header { background: #fff; color: #000; }
+  header { padding: 0; }
+  .game-name, .metadata { color: #222; }
+  main { width: 100%; margin: 0; padding: 0; border: 0; }
+  nav, footer, .skip-link { display: none; }
+}
