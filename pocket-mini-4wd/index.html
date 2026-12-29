@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="How Pocket Mini 4WD handles local game saves, rewarded ads, purchases and subscriptions. Includes data deletion instructions in English and Simplified Chinese.">
+  <meta name="description" content="How Pocket Mini 4WD handles local saves, regional privacy choices, rewarded ads, game analytics and purchases. Includes data deletion instructions in English and Simplified Chinese.">
   <link rel="canonical" href="https://qijiangyuan.github.io/privacy-policy/pocket-mini-4wd/">
   <link rel="stylesheet" href="./legal.css">
   <title>Privacy Policy | Pocket Mini 4WD</title>
@@ -15,7 +15,7 @@
       <p class="game-name">Pocket Mini 4WD <span lang="zh-CN">四驱工坊</span></p>
       <h1>Privacy Policy</h1>
       <p class="metadata">Riverstar Games · Android · <code>com.jcgame.siqugongfang.global</code></p>
-      <p class="metadata">Effective <time datetime="2026-12-17">December 17, 2026</time></p>
+      <p class="metadata">Effective <time datetime="2026-12-29">December 29, 2026</time></p>
       <nav aria-label="Page navigation">
         <a href="#chinese" lang="zh-CN">简体中文</a>
         <a href="#delete">Data deletion</a>
@@ -27,10 +27,15 @@
     <section aria-label="English privacy policy">
       <h2>Playing on your device</h2>
       <p>Riverstar Games provides Pocket Mini 4WD. You can play without creating a game account. The game saves your driver name, cars, setups, inventory, race times, replays, rewards and settings in its local Android storage. There is no game server backup. Race opponents are simulated on your device.</p>
-      <h2>Rewarded ads and your choices</h2>
-      <p>Rewarded videos are off by default. If you enable them, the game can initialize Unity LevelPlay and load a Unity Ads video before you choose to watch. The game requests non-personalized ads and signals a do-not-sell choice. It stores your setting, a request ID and the reward status on your device to prevent duplicate rewards and recover interrupted grants.</p>
-      <p>Unity and its advertising partners may process and share your IP address, approximate location, device and app identifiers including your advertising ID, device settings, app usage, purchase activity, ad views, taps and diagnostics. These data help deliver and measure ads, analyze performance and prevent fraud. See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s privacy policy for players</a> for details and ways to exercise your privacy rights.</p>
-      <p>When videos are available, use <strong>Settings → Google Play → Ad privacy</strong> to change your choice. Turning videos off stops new video requests. Your races and earned rewards remain available. You can also manage the advertising ID in Android privacy settings on supported devices.</p>
+      <h2>Privacy choices by game version</h2>
+      <p><strong>Versions without Google AdMob.</strong> Rewarded videos start off. If you turn them on, Unity LevelPlay can preload videos from Unity Ads. Versions with Firebase ask separately before starting game analytics.</p>
+      <p><strong>Versions with Google AdMob.</strong> At startup, Google’s User Messaging Platform (UMP) checks whether your region requires a privacy message. This can send Google your IP address and information about the app and device. Where a choice is required, the game waits for it. If Google confirms that no consent form is required, video preloading and game analytics can start automatically. Your saved decisions to turn either feature off still apply. If the check fails, you can keep playing while both features stay paused.</p>
+      <p>Open <strong>Settings → Google Play → Ad privacy</strong> to turn videos on or off, retry a failed check or reopen <strong>Google privacy options</strong> where available. Use <strong>Game analytics</strong> to change the separate analytics setting. A local switch cannot override a refusal in Google’s form.</p>
+      <h2>Optional rewarded videos</h2>
+      <p>Unity LevelPlay manages video ads from Unity Ads and, in supported versions, Google AdMob. The game can request a video in advance, but plays it only when you choose to watch for a reward. Turning videos off stops new requests without affecting races or earned rewards. Your device stores your settings, reward request IDs and delivery status to prevent duplicate rewards and recover interrupted grants.</p>
+      <p>Google, Unity and their advertising partners may collect and share your IP address, approximate location, advertising and app set IDs, device and app information, app launches, taps, video views and diagnostics such as crashes and load times. They use these data for ad delivery, measurement, performance analysis and fraud prevention. The game requests non-personalized Google ads and signals a do-not-sell choice to LevelPlay. You can manage your advertising ID in Android privacy settings on supported devices. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a> and <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s player privacy policy</a>.</p>
+      <h2>Game analytics</h2>
+      <p>When enabled, Google Analytics for Firebase receives app instance identifiers, device and installation information, language, game progress, race results, purchases and subscription status, and ad impressions and revenue. We use these data to understand how people play, improve the game and measure marketing results. Where the regional form does not cover analytics and a choice is needed, we ask separately. You can play and make purchases without enabling analytics. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
       <h2>Purchases and monthly membership</h2>
       <p>Google Play processes payments and keeps the store's order records. The game checks product IDs, purchase state, tokens, receipt signatures and subscription status on your device to verify, acknowledge and restore access. Riverstar Games does not receive your full payment card details. The game sends no receipt to a developer verification server.</p>
       <p>Use <strong>Restore purchases</strong> with the same Google Play account to recover eligible permanent items and active membership. Race history, local rewards and progress cannot be restored through Play Billing. Manage renewals or cancel through <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>.</p>
@@ -46,13 +51,18 @@
     </section>
     <section class="translation" id="chinese" lang="zh-CN">
       <h2 class="language-title">《四驱工坊》隐私政策</h2>
-      <p>本政策适用于 Riverstar Games 提供的《四驱工坊》（Pocket Mini 4WD）安卓 Google Play 版，自 2026 年 12 月 17 日起生效。</p>
+      <p>本政策适用于 Riverstar Games 提供的《四驱工坊》（Pocket Mini 4WD）安卓 Google Play 版，自 2026 年 12 月 29 日起生效。</p>
       <h3>本机游戏数据</h3>
       <p>你无需注册游戏账号即可游玩。车手名称、车辆与配装、背包、比赛成绩、回放、奖励记录及设置保存在本机应用存储中。游戏没有存档备份服务器，比赛对手由本机模拟。</p>
-      <h3>激励广告与隐私选择</h3>
-      <p>激励视频默认关闭。你主动开启后，游戏可初始化 Unity LevelPlay，并在你选择观看前预加载 Unity Ads 视频。游戏会请求非个性化广告，并向平台传递不出售个人信息的选择。游戏在本机保存开关状态、奖励请求编号和处理状态，防止重复发奖，并在发奖中断后补发。</p>
-      <p>Unity 及其广告合作伙伴可能处理和共享 IP 地址、大致位置、广告标识符等设备及应用标识、设备设置、应用使用情况、购买活动、广告观看和点击记录及诊断数据，用于广告投放、效果衡量、性能分析和防欺诈。数据处理细节和隐私权行使方式请参阅 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 玩家隐私政策</a>。</p>
-      <p>提供激励视频时，可在<strong>设置 → Google Play → 广告隐私选项</strong>修改选择。关闭后，游戏会停止请求新视频，不影响正常比赛和已有奖励。设备支持时，也可以在 Android 隐私设置里管理广告标识符。</p>
+      <h3>不同版本的隐私选择</h3>
+      <p><strong>未接入 Google AdMob 的版本</strong>默认关闭激励视频。你开启后，Unity LevelPlay 可预加载 Unity Ads 视频。使用 Firebase 的版本会在启动游戏统计前单独征求你的同意。</p>
+      <p><strong>接入 Google AdMob 的版本</strong>会在启动时通过 Google 用户消息平台（UMP）判断所在地区是否需要显示隐私消息。检查过程可能向 Google 发送 IP 地址、应用与设备信息。需要确认时，游戏会等待你选择。若 Google 确认无需征求同意，游戏可自动开始预加载激励视频和进行游戏统计。你之前手动关闭的选项会保持关闭。若地区检查失败，两项功能会暂停，游戏仍可继续。</p>
+      <p>进入<strong>设置 → Google Play → 广告隐私选项</strong>，可开关激励视频、在检查失败后重试，或在适用地区重新打开<strong>Google 隐私选项</strong>。你也可以进入<strong>游戏统计</strong>单独调整统计开关。本机开关不能覆盖你在 Google 表单中作出的拒绝选择。</p>
+      <h3>自选激励视频</h3>
+      <p>游戏通过 Unity LevelPlay 管理 Unity Ads 提供的广告，接入 Google AdMob 的版本也可由 Google 提供广告。游戏可能提前请求视频，只有你选择观看以获取奖励时才会播放。关闭视频会停止新请求，不影响比赛或已有奖励。游戏在本机保存设置、奖励请求编号和发放状态，防止重复发奖，并在发奖中断后补发。</p>
+      <p>Google、Unity 及其广告合作伙伴可能收集和共享 IP 地址、大致位置、广告标识符、应用集标识符、设备和应用信息、应用启动、点击和观看记录，以及崩溃和加载时间等诊断信息，用于投放广告、衡量效果、分析性能和防范欺诈。游戏会向 Google 请求非个性化广告，并向 LevelPlay 传递不出售个人信息的选择。设备支持时，你可以在 Android 隐私设置中管理广告标识符。详情见 <a href="https://policies.google.com/technologies/partner-sites?hl=zh-CN">Google 如何使用数据</a>和 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 玩家隐私政策</a>。</p>
+      <h3>游戏统计</h3>
+      <p>启用统计时，Google Analytics for Firebase 会接收应用实例标识、设备与安装来源信息、语言、游戏进度、比赛结果、购买和订阅状态、广告展示及收益信息。我们使用这些数据了解玩家体验、改进游戏并评估推广效果。如果需要确认统计选择且地区表单未涵盖此项，游戏会单独询问。关闭统计仍可游玩和购买。详情见 <a href="https://policies.google.com/privacy?hl=zh-CN">Google 隐私政策</a>。</p>
       <h3>一次性购买和月订阅</h3>
       <p>Google Play 处理付款并保留商店订单记录。游戏在本机核对商品编号、购买状态、购买令牌、订单签名和订阅状态，以验证、确认并恢复权益。Riverstar Games 不会收到你的完整银行卡信息。游戏不会将订单凭据上传到开发者验单服务器。</p>
       <p>使用原 Google Play 账号，点击<strong>恢复购买</strong>可恢复符合条件的永久商品和有效会员权益。此操作无法恢复比赛历史、本机奖励记录或游戏进度。可前往 <a href="https://play.google.com/store/account/subscriptions">Google Play 订阅管理</a>管理续费或取消订阅。</p>
